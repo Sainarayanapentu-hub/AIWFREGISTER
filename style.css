@@ -1,0 +1,135 @@
+*{
+    margin: 00;
+    padding: 00;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body {
+      color: #333;
+
+}
+:root{
+    --primary: #15b800; 
+}
+header.first-header{
+    background: #dfa397;
+    width : 100vw;
+    height: 12vh;
+}
+#logo {
+  display: box;
+  margin: 15px; 
+  float: left;
+  height: 80px;
+  width: 150px;
+  border-radius: 75%; /* makes it a rectangle */
+}
+header.second-header{
+    background: #72b1ae;
+    width: 100vw;
+    height: 12vh;
+}
+.banner{
+    font-size: 2.5rem;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif ;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+body {
+   font-family: "Noto Sans Telugu", Arial, sans-serif;
+   background: #f9f9f9;
+}
+.container {
+   max-width: 500px;
+   margin: 30px auto;
+   background: #d6785b;
+   padding: 24px;
+   border-radius: 8px;
+}
+h2 {
+   text-align: center; 
+   color: #532fb8;
+}
+label {
+   display: block;
+   margin-bottom: 8px;
+   font-weight: bold;
+}
+input, select, textarea {
+   width: 100%;
+   padding: 7px;
+   margin-bottom: 14px;
+   border-radius: 4px;
+   border: 1px solid #a19d9d;
+}
+button {
+   background: #fd9904;
+   color: #000000;
+   padding: 8px 22px;
+   border: none;
+   border-radius: 34px;
+   cursor: pointer; 
+
+}
+button:hover {
+   background: #df7676;
+}
+header.three-header{
+    background: #dacb77;
+    width : 100vw;
+    height: 7vh;
+}
+/* Page sections */
+.page {
+      display: none;
+      padding: 50px;
+      justify-content: center;
+      text-align: center;
+      height: 180vh;
+}
+.active {
+      display: block;
+}
+
+#Art {
+      background: #dbeafe;
+}
+
+    #News {
+      background: #fde68a;
+    }
+
+    #about {
+      background: #bbf7d0;
+    }
+
+    #Events {
+      background: #fecdd3;
+    }
+    #Register {
+    background-image: url("background.jpg");
+    background-position:center;   /* Center the image */
+    background-size: cover;  /* makes it stretch & cover full page */
+    font-family: "Noto Sans Telugu",Arial, sans-serif;
+    }
+    .container {
+    max-width: 500px;
+    margin: 30px auto;
+    background: #d6785b;
+    padding: 24px;
+    border-radius: 8px;
+    }
+footer {
+    background: #ffffff00;
+    color: #fff;
+    padding: 40px;
+ }
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+}
